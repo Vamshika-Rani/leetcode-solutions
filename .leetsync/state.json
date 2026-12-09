@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796798522351,
+  "updatedAt": 1796798818392,
   "devices": {
     "b9e9c9c8-bda0-4acd-a7bf-6717c04c229b": {
-      "lastSeen": 1796798517587
+      "lastSeen": 1796798817577
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "14": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "26": {
       "attempts": 1,
@@ -63,7 +63,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "27": {
       "attempts": 1,
@@ -82,7 +82,7 @@
         "Two Pointers"
       ],
       "title": "Remove Element",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "35": {
       "attempts": 2,
@@ -101,7 +101,7 @@
         "Binary Search"
       ],
       "title": "Search Insert Position",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "53": {
       "attempts": 1,
@@ -121,7 +121,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "66": {
       "attempts": 4,
@@ -140,7 +140,7 @@
         "Math"
       ],
       "title": "Plus One",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "73": {
       "attempts": 1,
@@ -160,7 +160,7 @@
         "Matrix"
       ],
       "title": "Set Matrix Zeroes",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "75": {
       "attempts": 1,
@@ -182,7 +182,7 @@
         "Bubble Sort"
       ],
       "title": "Sort Colors",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "88": {
       "attempts": 2,
@@ -202,7 +202,7 @@
         "Sorting"
       ],
       "title": "Merge Sorted Array",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "121": {
       "attempts": 3,
@@ -221,7 +221,7 @@
         "Dynamic Programming"
       ],
       "title": "Best Time to Buy and Sell Stock",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "125": {
       "attempts": 1,
@@ -240,7 +240,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "136": {
       "attempts": 2,
@@ -259,7 +259,7 @@
         "Bit Manipulation"
       ],
       "title": "Single Number",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "169": {
       "attempts": 1,
@@ -282,7 +282,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "189": {
       "attempts": 4,
@@ -302,7 +302,7 @@
         "Two Pointers"
       ],
       "title": "Rotate Array",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "202": {
       "attempts": 1,
@@ -323,7 +323,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Happy Number",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "205": {
       "attempts": 3,
@@ -342,7 +342,7 @@
         "String"
       ],
       "title": "Isomorphic Strings",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "217": {
       "attempts": 1,
@@ -362,7 +362,27 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1796798517587
+      "at": 1796798817577
+    },
+    "219": {
+      "attempts": 2,
+      "bestMemory": "29.6 MB (Beats 15%)",
+      "bestRuntime": "73 ms (Beats 39%)",
+      "date": "2026-12-09",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-09",
+      "folderName": "0219-Contains-Duplicate-II",
+      "language": "Python",
+      "number": 219,
+      "slug": "contains-duplicate-ii",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sliding Window"
+      ],
+      "title": "Contains Duplicate II",
+      "at": 1796798817577
     },
     "258": {
       "attempts": 1,
@@ -382,7 +402,7 @@
         "Number Theory"
       ],
       "title": "Add Digits",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "268": {
       "attempts": 2,
@@ -405,7 +425,7 @@
         "Sorting"
       ],
       "title": "Missing Number",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "283": {
       "attempts": 1,
@@ -424,7 +444,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "349": {
       "attempts": 1,
@@ -446,7 +466,7 @@
         "Sorting"
       ],
       "title": "Intersection of Two Arrays",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "485": {
       "attempts": 1,
@@ -464,7 +484,7 @@
         "Array"
       ],
       "title": "Max Consecutive Ones",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "704": {
       "attempts": 2,
@@ -483,7 +503,7 @@
         "Binary Search"
       ],
       "title": "Binary Search",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "1295": {
       "attempts": 1,
@@ -502,7 +522,7 @@
         "Math"
       ],
       "title": "Find Numbers with Even Number of Digits",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "1903": {
       "attempts": 1,
@@ -522,7 +542,7 @@
         "Greedy"
       ],
       "title": "Largest Odd Number in String",
-      "at": 1796798517587
+      "at": 1796798817577
     },
     "2149": {
       "attempts": 1,
@@ -542,7 +562,7 @@
         "Simulation"
       ],
       "title": "Rearrange Array Elements by Sign",
-      "at": 1796798517587
+      "at": 1796798817577
     }
   },
   "achievements": {
@@ -576,7 +596,7 @@
   ],
   "bests": {
     "longestStreak": 5,
-    "pushes": 38
+    "pushes": 39
   },
   "identity": {
     "installId": "1481a6b1-4741-4445-b56d-7a573eb172a6",
