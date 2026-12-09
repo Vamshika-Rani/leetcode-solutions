@@ -2,7 +2,7 @@
 
 # 1. Two Sum
 
-![Difficulty](https://img.shields.io/badge/DIFFICULTY-Easy-00b8a3?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-Python-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-2-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2026--10--11-605d5d?style=for-the-badge&labelColor=1a1a2e)
+![Difficulty](https://img.shields.io/badge/DIFFICULTY-Easy-00b8a3?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-Python-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-3-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2026--12--09-605d5d?style=for-the-badge&labelColor=1a1a2e)
 
 [![View on LeetCode](https://img.shields.io/badge/View%20on-LeetCode-ffa116?style=flat-square&logo=leetcode&logoColor=ffa116)](https://leetcode.com/problems/two-sum/)
 
@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: Array, Hash Table — best runtime 2412 ms (Beats 8%), best memory 13.2 MB (Beats 39%)" src="panel-dark.svg">
+  <img alt="Topics: Array, Hash Table — best runtime 2412 ms (Beats 8%), best memory 13 MB (Beats 59%)" src="panel-dark.svg">
 </picture>
 
 </div>
@@ -24,9 +24,9 @@
 
 | | |
 |:--|:--|
-| **Attempts** | 3 before accepted |
-| **Time to solve** | 100 h 8 min |
-| **Verdicts** | ❌ Wrong Answer → ✅ Accepted → ✅ Accepted |
+| **Attempts** | 4 before accepted |
+| **Time to solve** | 1505 h 14 min |
+| **Verdicts** | ❌ Wrong Answer → ✅ Accepted → ✅ Accepted → ✅ Accepted |
 
 ---
 
@@ -36,12 +36,13 @@ _No notes yet._
 
 ---
 
-### SOLUTIONS (2)
+### SOLUTIONS (3)
 
 | # | File | Language | Date |
 |:-:|------|:--------:|:----:|
-| 1 | [sol1.py](./sol1.py) | `Python` | 2026-10-11 |
-| 2 | [sol2.py](./sol2.py) | `Python` | 2026-10-11 ← **latest** |
+| 1 | [sol1.py](./sol1.py) | `Python` | 2026-12-09 |
+| 2 | [sol2.py](./sol2.py) | `Python` | 2026-12-09 |
+| 3 | [sol3.py](./sol3.py) | `Python` | 2026-12-09 ← **latest** |
 
 ---
 
@@ -57,31 +58,33 @@ You can return the answer in any order.
 
 **Example 1:**
 
-```
+**Input:** `nums = [2,7,11,15], target = 9`
 
-**Input:** nums = [2,7,11,15], target = 9
-**Output:** [0,1]
-**Explanation:** Because nums[0] + nums[1] == 9, we return [0, 1].
+**Output:** `[0,1]`
 
-```
+**Explanation:**
+
+The sum of `nums[0]` and `nums[1]` is `2 + 7 = 9`, which equals the target. Therefore, the indices `[0, 1]` are returned.
 
 **Example 2:**
 
-```
+**Input:** `nums = [3,2,4], target = 6`
 
-**Input:** nums = [3,2,4], target = 6
-**Output:** [1,2]
+**Output:** `[1,2]`
 
-```
+**Explanation:**
+
+The sum of `nums[1]` and `nums[2]` is `2 + 4 = 6`, which equals the target. Therefore, the indices `[1, 2]` are returned.
 
 **Example 3:**
 
-```
+**Input:** `nums = [3,3], target = 6`
 
-**Input:** nums = [3,3], target = 6
-**Output:** [0,1]
+**Output:** `[0,1]`
 
-```
+**Explanation:**
+
+The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Therefore, the indices `[0, 1]` are returned.
 
  
 
