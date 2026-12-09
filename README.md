@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-26%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-21%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-5%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-27%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-22%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-5%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -35,6 +35,7 @@
 | 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `Python` | 2026-10-10 |
 | 35 | [Search Insert Position](problems/0035-Search-Insert-Position) | 🟩 Easy | `Python` | 2026-10-14 |
 | 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Python` | 2026-10-08 |
+| 66 | [Plus One](problems/0066-Plus-One) | 🟩 Easy | `Python` | 2026-12-09 |
 | 73 | [Set Matrix Zeroes](problems/0073-Set-Matrix-Zeroes) | 🟧 Medium | `Python` | 2026-10-07 |
 | 75 | [Sort Colors](problems/0075-Sort-Colors) | 🟧 Medium | `Python` | 2026-10-07 |
 | 88 | [Merge Sorted Array](problems/0088-Merge-Sorted-Array) | 🟩 Easy | `Python` | 2026-10-11 |
