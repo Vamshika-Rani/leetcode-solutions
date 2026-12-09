@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: Array, Math — best runtime 0 ms (Beats 100%), best memory 12.3 MB (Beats 8%)" src="panel-dark.svg">
+  <img alt="Topics: Array, Math — best runtime 0 ms (Beats 100%), best memory 12.1 MB (Beats 80%)" src="panel-dark.svg">
 </picture>
 
 </div>
@@ -24,9 +24,9 @@
 
 | | |
 |:--|:--|
-| **Attempts** | first try |
+| **Attempts** | 2 before accepted |
 | **Time to solve** | 1426 h 48 min |
-| **Verdicts** | ✅ Accepted |
+| **Verdicts** | ✅ Accepted → ✅ Accepted |
 
 ---
 
