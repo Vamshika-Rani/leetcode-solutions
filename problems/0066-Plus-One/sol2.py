@@ -4,7 +4,7 @@
 # Language   : Python
 # Solution   : #2
 # Runtime    : 0 ms (Beats 100%)
-# Memory     : 12.1 MB (Beats 80%)
+# Memory     : 12.2 MB (Beats 55%)
 # Link       : https://leetcode.com/problems/plus-one/
 # ==========================================================
 
