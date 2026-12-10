@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1796879207452,
+  "updatedAt": 1796879518223,
   "devices": {
     "b9e9c9c8-bda0-4acd-a7bf-6717c04c229b": {
-      "lastSeen": 1796879206929
+      "lastSeen": 1796879517583
     }
   },
   "problems": {
@@ -24,7 +24,7 @@
         "Hash Table"
       ],
       "title": "Two Sum",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "14": {
       "attempts": 1,
@@ -44,7 +44,7 @@
         "Trie"
       ],
       "title": "Longest Common Prefix",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "26": {
       "attempts": 1,
@@ -63,7 +63,7 @@
         "Two Pointers"
       ],
       "title": "Remove Duplicates from Sorted Array",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "27": {
       "attempts": 1,
@@ -82,7 +82,7 @@
         "Two Pointers"
       ],
       "title": "Remove Element",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "35": {
       "attempts": 2,
@@ -101,7 +101,7 @@
         "Binary Search"
       ],
       "title": "Search Insert Position",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "53": {
       "attempts": 1,
@@ -121,7 +121,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "66": {
       "attempts": 4,
@@ -140,7 +140,7 @@
         "Math"
       ],
       "title": "Plus One",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "73": {
       "attempts": 1,
@@ -160,7 +160,7 @@
         "Matrix"
       ],
       "title": "Set Matrix Zeroes",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "75": {
       "attempts": 1,
@@ -182,7 +182,7 @@
         "Bubble Sort"
       ],
       "title": "Sort Colors",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "88": {
       "attempts": 2,
@@ -202,7 +202,7 @@
         "Sorting"
       ],
       "title": "Merge Sorted Array",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "121": {
       "attempts": 3,
@@ -221,7 +221,7 @@
         "Dynamic Programming"
       ],
       "title": "Best Time to Buy and Sell Stock",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "125": {
       "attempts": 1,
@@ -240,7 +240,7 @@
         "String"
       ],
       "title": "Valid Palindrome",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "136": {
       "attempts": 2,
@@ -259,7 +259,7 @@
         "Bit Manipulation"
       ],
       "title": "Single Number",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "169": {
       "attempts": 1,
@@ -282,7 +282,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "189": {
       "attempts": 4,
@@ -302,7 +302,7 @@
         "Two Pointers"
       ],
       "title": "Rotate Array",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "202": {
       "attempts": 1,
@@ -323,7 +323,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Happy Number",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "205": {
       "attempts": 3,
@@ -342,7 +342,7 @@
         "String"
       ],
       "title": "Isomorphic Strings",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "217": {
       "attempts": 1,
@@ -362,7 +362,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "219": {
       "attempts": 2,
@@ -382,7 +382,7 @@
         "Sliding Window"
       ],
       "title": "Contains Duplicate II",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "258": {
       "attempts": 1,
@@ -402,7 +402,7 @@
         "Number Theory"
       ],
       "title": "Add Digits",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "268": {
       "attempts": 2,
@@ -425,7 +425,7 @@
         "Sorting"
       ],
       "title": "Missing Number",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "283": {
       "attempts": 1,
@@ -444,7 +444,7 @@
         "Two Pointers"
       ],
       "title": "Move Zeroes",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "349": {
       "attempts": 1,
@@ -466,7 +466,7 @@
         "Sorting"
       ],
       "title": "Intersection of Two Arrays",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "414": {
       "attempts": 1,
@@ -485,7 +485,7 @@
         "Sorting"
       ],
       "title": "Third Maximum Number",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "485": {
       "attempts": 1,
@@ -503,7 +503,7 @@
         "Array"
       ],
       "title": "Max Consecutive Ones",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "704": {
       "attempts": 2,
@@ -522,7 +522,26 @@
         "Binary Search"
       ],
       "title": "Binary Search",
-      "at": 1796879206929
+      "at": 1796879517583
+    },
+    "724": {
+      "attempts": 1,
+      "bestMemory": "12.3 MB (Beats 100%)",
+      "bestRuntime": "3675 ms (Beats 5%)",
+      "date": "2026-12-10",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-10",
+      "folderName": "0724-Find-Pivot-Index",
+      "language": "Python",
+      "number": 724,
+      "slug": "find-pivot-index",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Find Pivot Index",
+      "at": 1796879517583
     },
     "1295": {
       "attempts": 1,
@@ -541,7 +560,7 @@
         "Math"
       ],
       "title": "Find Numbers with Even Number of Digits",
-      "at": 1796879206929
+      "at": 1796879517583
     },
     "1903": {
       "attempts": 1,
@@ -561,7 +580,26 @@
         "Greedy"
       ],
       "title": "Largest Odd Number in String",
-      "at": 1796879206929
+      "at": 1796879517583
+    },
+    "1991": {
+      "attempts": 1,
+      "bestMemory": "12.3 MB (Beats 7%)",
+      "bestRuntime": "5 ms (Beats 7%)",
+      "date": "2026-12-10",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-10",
+      "folderName": "1991-Find-the-Middle-Index-in-Array",
+      "language": "Python",
+      "number": 1991,
+      "slug": "find-the-middle-index-in-array",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "title": "Find the Middle Index in Array",
+      "at": 1796879517583
     },
     "2149": {
       "attempts": 1,
@@ -581,7 +619,7 @@
         "Simulation"
       ],
       "title": "Rearrange Array Elements by Sign",
-      "at": 1796879206929
+      "at": 1796879517583
     }
   },
   "achievements": {
@@ -611,11 +649,12 @@
     "2026-10-16",
     "2026-10-17",
     "2026-10-19",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
   "bests": {
     "longestStreak": 5,
-    "pushes": 41
+    "pushes": 43
   },
   "identity": {
     "installId": "1481a6b1-4741-4445-b56d-7a573eb172a6",
