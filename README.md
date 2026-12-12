@@ -52,7 +52,7 @@
 | 258 | [Add Digits](problems/0258-Add-Digits) | 🟩 Easy | `Python` | 2026-10-17 |
 | 268 | [Missing Number](problems/0268-Missing-Number) | 🟩 Easy | `Python` | 2026-10-14 |
 | 283 | [Move Zeroes](problems/0283-Move-Zeroes) | 🟩 Easy | `Python` | 2026-10-06 |
-| 349 | [Intersection of Two Arrays](problems/0349-Intersection-of-Two-Arrays) | 🟩 Easy | `Python` | 2026-10-15 |
+| 349 | [Intersection of Two Arrays](problems/0349-Intersection-of-Two-Arrays) | 🟩 Easy | `Python` | 2026-12-12 |
 | 414 | [Third Maximum Number](problems/0414-Third-Maximum-Number) | 🟩 Easy | `Python` | 2026-12-09 |
 | 448 | [Find All Numbers Disappeared in an Array](problems/0448-Find-All-Numbers-Disappeared-in-an-Array) | 🟩 Easy | `Python` | 2026-12-10 |
 | 485 | [Max Consecutive Ones](problems/0485-Max-Consecutive-Ones) | 🟩 Easy | `Python` | 2026-10-05 |
