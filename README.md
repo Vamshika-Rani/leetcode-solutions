@@ -45,7 +45,7 @@
 | 169 | [Majority Element](problems/0169-Majority-Element) | 🟩 Easy | `Python` | 2026-10-06 |
 | 189 | [Rotate Array](problems/0189-Rotate-Array) | 🟧 Medium | `Python` | 2026-10-05 |
 | 202 | [Happy Number](problems/0202-Happy-Number) | 🟩 Easy | `Python` | 2026-10-19 |
-| 205 | [Isomorphic Strings](problems/0205-Isomorphic-Strings) | 🟩 Easy | `Python` | 2026-09-26 |
+| 205 | [Isomorphic Strings](problems/0205-Isomorphic-Strings) | 🟩 Easy | `Python` | 2026-12-17 |
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Python` | 2026-10-11 |
 | 219 | [Contains Duplicate II](problems/0219-Contains-Duplicate-II) | 🟩 Easy | `Python` | 2026-12-09 |
 | 242 | [Valid Anagram](problems/0242-Valid-Anagram) | 🟩 Easy | `Python` | 2026-12-12 |
