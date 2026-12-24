@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-40%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-35%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-5%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-41%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-35%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-6%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-0%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -27,6 +27,24 @@
 
 </div>
 
+**Latest 10**
+
+| # | Problem | Difficulty | Language | Date |
+|:---:|:--------|:----------:|:--------:|:----:|
+| 1748 | [Sum of Unique Elements](problems/1748-Sum-of-Unique-Elements) | 🟩 Easy | `Python` | 2026-12-24 |
+| 686 | [Repeated String Match](problems/0686-Repeated-String-Match) | 🟧 Medium | `Python` | 2026-12-24 |
+| 383 | [Ransom Note](problems/0383-Ransom-Note) | 🟩 Easy | `Python` | 2026-12-17 |
+| 205 | [Isomorphic Strings](problems/0205-Isomorphic-Strings) | 🟩 Easy | `Python` | 2026-12-17 |
+| 349 | [Intersection of Two Arrays](problems/0349-Intersection-of-Two-Arrays) | 🟩 Easy | `Python` | 2026-12-12 |
+| 242 | [Valid Anagram](problems/0242-Valid-Anagram) | 🟩 Easy | `Python` | 2026-12-12 |
+| 605 | [Can Place Flowers](problems/0605-Can-Place-Flowers) | 🟩 Easy | `Python` | 2026-12-11 |
+| 1991 | [Find the Middle Index in Array](problems/1991-Find-the-Middle-Index-in-Array) | 🟩 Easy | `Python` | 2026-12-10 |
+| 1752 | [Check if Array Is Sorted and Rotated](problems/1752-Check-if-Array-Is-Sorted-and-Rotated) | 🟩 Easy | `Python` | 2026-12-10 |
+| 977 | [Squares of a Sorted Array](problems/0977-Squares-of-a-Sorted-Array) | 🟩 Easy | `Python` | 2026-12-10 |
+
+<details>
+<summary><strong>🟩 Easy</strong> — 35 solved</summary>
+
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 1 | [Two Sum](problems/0001-Two-Sum) | 🟩 Easy | `Python` | 2026-12-09 |
@@ -34,16 +52,12 @@
 | 26 | [Remove Duplicates from Sorted Array](problems/0026-Remove-Duplicates-from-Sorted-Array) | 🟩 Easy | `Python` | 2026-10-06 |
 | 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `Python` | 2026-10-10 |
 | 35 | [Search Insert Position](problems/0035-Search-Insert-Position) | 🟩 Easy | `Python` | 2026-10-14 |
-| 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Python` | 2026-10-08 |
 | 66 | [Plus One](problems/0066-Plus-One) | 🟩 Easy | `Python` | 2026-12-09 |
-| 73 | [Set Matrix Zeroes](problems/0073-Set-Matrix-Zeroes) | 🟧 Medium | `Python` | 2026-10-07 |
-| 75 | [Sort Colors](problems/0075-Sort-Colors) | 🟧 Medium | `Python` | 2026-10-07 |
 | 88 | [Merge Sorted Array](problems/0088-Merge-Sorted-Array) | 🟩 Easy | `Python` | 2026-10-11 |
 | 121 | [Best Time to Buy and Sell Stock](problems/0121-Best-Time-to-Buy-and-Sell-Stock) | 🟩 Easy | `Python` | 2026-10-13 |
 | 125 | [Valid Palindrome](problems/0125-Valid-Palindrome) | 🟩 Easy | `Python` | 2026-09-25 |
 | 136 | [Single Number](problems/0136-Single-Number) | 🟩 Easy | `Python` | 2026-10-13 |
 | 169 | [Majority Element](problems/0169-Majority-Element) | 🟩 Easy | `Python` | 2026-10-06 |
-| 189 | [Rotate Array](problems/0189-Rotate-Array) | 🟧 Medium | `Python` | 2026-10-05 |
 | 202 | [Happy Number](problems/0202-Happy-Number) | 🟩 Easy | `Python` | 2026-10-19 |
 | 205 | [Isomorphic Strings](problems/0205-Isomorphic-Strings) | 🟩 Easy | `Python` | 2026-12-17 |
 | 217 | [Contains Duplicate](problems/0217-Contains-Duplicate) | 🟩 Easy | `Python` | 2026-10-11 |
@@ -68,7 +82,22 @@
 | 1752 | [Check if Array Is Sorted and Rotated](problems/1752-Check-if-Array-Is-Sorted-and-Rotated) | 🟩 Easy | `Python` | 2026-12-10 |
 | 1903 | [Largest Odd Number in String](problems/1903-Largest-Odd-Number-in-String) | 🟩 Easy | `Python` | 2026-09-25 |
 | 1991 | [Find the Middle Index in Array](problems/1991-Find-the-Middle-Index-in-Array) | 🟩 Easy | `Python` | 2026-12-10 |
+
+</details>
+
+<details>
+<summary><strong>🟧 Medium</strong> — 6 solved</summary>
+
+| # | Problem | Difficulty | Language | Date |
+|:---:|:--------|:----------:|:--------:|:----:|
+| 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `Python` | 2026-10-08 |
+| 73 | [Set Matrix Zeroes](problems/0073-Set-Matrix-Zeroes) | 🟧 Medium | `Python` | 2026-10-07 |
+| 75 | [Sort Colors](problems/0075-Sort-Colors) | 🟧 Medium | `Python` | 2026-10-07 |
+| 189 | [Rotate Array](problems/0189-Rotate-Array) | 🟧 Medium | `Python` | 2026-10-05 |
+| 686 | [Repeated String Match](problems/0686-Repeated-String-Match) | 🟧 Medium | `Python` | 2026-12-24 |
 | 2149 | [Rearrange Array Elements by Sign](problems/2149-Rearrange-Array-Elements-by-Sign) | 🟧 Medium | `Python` | 2026-10-06 |
+
+</details>
 
 ---
 
